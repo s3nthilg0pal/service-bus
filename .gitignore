@@ -1,0 +1,107 @@
+# .gitignore for combined .NET and Python projects
+
+# ----------------------
+# Visual Studio / Rider
+# ----------------------
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# ----------------------
+# .NET / Visual Studio
+# ----------------------
+bin/
+obj/
+out/
+artifacts/
+TestResults/
+*.nupkg
+*.snupkg
+packages/
+.project.lock.json
+project.assets.json
+*.dll
+*.exe
+*.pdb
+*.winmd
+*.appx
+*.appxrecipe
+publish/
+*.publish.xml
+
+# Rider / JetBrains
+*.sln.iml
+
+# ----------------------
+# Python
+# ----------------------
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+env/
+venv/
+ENV/
+.venv/
+.Python
+
+# Distribution / packaging
+build/
+dist/
+eggs/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+*.whl
+pip-wheel-metadata/
+
+# Test / tooling
+.pytest_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+nosetests.xml
+coverage.xml
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Django / local dev
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+instance/
+
+# Flask
+instance/
+.webassets-cache
+
+# Celery
+celerybeat-schedule
+
+# pip
+pip-log.txt
+pip-delete-this-directory.txt
+
+# PyCharm
+*.iml
+
+# ----------------------
+# OS files
+# ----------------------
+.DS_Store
+Thumbs.db
